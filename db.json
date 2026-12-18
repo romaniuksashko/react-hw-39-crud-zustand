@@ -1,0 +1,17 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "isFavourite": true,
+      "name": "Alex",
+      "number": "+360054455"
+    },
+    {
+      "id": "UuqT6yNGDhA",
+      "isFavourite": false,
+      "name": "Someone",
+      "number": "4444555"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

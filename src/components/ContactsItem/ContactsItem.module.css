@@ -1,0 +1,59 @@
+.item__row {
+  padding: 10px;
+}
+
+.item__star__deactivated {
+  fill: #808080;
+  width: 20px;
+  height: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.item__star__deactivated:hover {
+  fill: #ffd000;
+}
+
+.item__star__activated {
+  fill: #ffd000;
+  width: 20px;
+  height: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.item__name {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.item__number {
+  font-size: 16px;
+  line-height: 1.25;
+  text-decoration: solid underline;
+}
+
+.item__edit {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+
+  background-color: #3a72ff;
+  padding: 5px;
+  border-radius: 4px;
+  border: none;
+}
+
+.item__delete {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+
+  background-color: #ff0000;
+  padding: 5px;
+  border-radius: 4px;
+  border: none;
+}

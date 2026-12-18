@@ -1,0 +1,38 @@
+.count {
+  margin-bottom: 25px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  background-color: #808080;
+  color: #ffffff;
+  text-align: center;
+}
+
+.status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.error {
+  font-size: 20px;
+  font-weight: 800;
+  color: red;
+}
+
+.table {
+  list-style: none;
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+  border: #0000d6 5px solid;
+  border-radius: 20px;
+}
+
+.table__header {
+  padding: 10px;
+  background-color: #1e90ff;
+}
+
+.table__text {
+  color: #ffffff;
+}

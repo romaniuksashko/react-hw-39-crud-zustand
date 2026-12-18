@@ -1,0 +1,11 @@
+.select {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;  
+  line-height: 1.25;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 25px;
+  background-color: #FFD000;
+}
